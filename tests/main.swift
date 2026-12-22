@@ -232,6 +232,11 @@ let skipped = try! Exporter.export(scan, into: out, options: lean, now: now, sec
 check(!skipped.files.contains { $0.name.hasPrefix("Passwords") || $0.name.hasPrefix("History") }, "--no-passwords and --no-history")
 check(!read(skipped.folder, "Read me.txt").contains("Import Passwords"), "read me skips password steps when there's no passwords file")
 
+// iCloud: anything inside iCloud Drive counts as synced; a temp folder doesn't.
+check(Exporter.syncsToICloud(URL(fileURLWithPath: NSHomeDirectory() + "/Library/Mobile Documents/com~apple~CloudDocs/x")), "iCloud Drive folders count as synced")
+check(!Exporter.syncsToICloud(out), "a local folder isn't synced")
+check(!Exporter.defaultFolder(keepingPasswordsOffICloud: false).path.isEmpty, "default folder")
+
 // Missing folder.
 do {
     _ = try Exporter.scan(base.appendingPathComponent("nope"))

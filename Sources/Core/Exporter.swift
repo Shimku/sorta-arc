@@ -138,6 +138,30 @@ enum Exporter {
         return result
     }
 
+    /// True when a folder syncs to iCloud Drive, including Desktop and Documents when
+    /// "Desktop & Documents Folders" is on. The passwords file is plain text, so it
+    /// shouldn't land there without the person knowing.
+    static func syncsToICloud(_ url: URL) -> Bool {
+        let path = url.resolvingSymlinksInPath().standardizedFileURL.path
+        if path.contains("/Library/Mobile Documents/") { return true }
+        if FileManager.default.isUbiquitousItem(at: url) { return true }
+        let home = FileManager.default.homeDirectoryForCurrentUser.path
+        let cloud = home + "/Library/Mobile Documents/com~apple~CloudDocs/"
+        for folder in ["Desktop", "Documents"] where path == home + "/" + folder || path.hasPrefix(home + "/" + folder + "/") {
+            if FileManager.default.fileExists(atPath: cloud + folder) { return true }
+        }
+        return false
+    }
+
+    /// Desktop, or Downloads (then home) if the Desktop syncs to iCloud.
+    static func defaultFolder(keepingPasswordsOffICloud: Bool) -> URL {
+        let home = FileManager.default.homeDirectoryForCurrentUser
+        let desktop = home.appendingPathComponent("Desktop", isDirectory: true)
+        guard keepingPasswordsOffICloud, syncsToICloud(desktop) else { return desktop }
+        let downloads = home.appendingPathComponent("Downloads", isDirectory: true)
+        return syncsToICloud(downloads) ? home : downloads
+    }
+
     // MARK: - Pieces
 
     static func noteFiles(_ root: URL) -> [URL] {

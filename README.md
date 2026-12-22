@@ -13,7 +13,7 @@ By the way, I'm also building [Sorta](https://sorta.so), a spatial AI workspace,
 ## How to use it
 
 1. [Download](https://github.com/Shimku/sorta-arc/releases/latest/download/Sorta-Arc.zip) and double-click the zip to unzip it.
-2. Double-click **Sorta Arc**. If macOS says it can't check the app for malware, click Done, open System Settings > Privacy & Security, scroll down and click Open Anyway. On macOS 14 or older, right-click the app and choose Open.
+2. Double-click **Sorta Arc**. macOS asks if you want to open an app downloaded from the internet. Click Open.
 3. Click **Save Everything** and pick a folder.
 4. macOS asks for your password to use "Arc Safe Storage", which is the key Arc locked your passwords with. Type your Mac password and click Allow.
 5. Open **Your Arc tabs.html**, or import **Bookmarks to import.html** and **Passwords.csv** into your new browser. Delete Passwords.csv afterwards, it isn't encrypted.
@@ -22,7 +22,7 @@ Keep Arc and its data folder until you're done, the app reads from it.
 
 ### Terminal version
 
-Open Terminal, paste this and press Return. It saves everything to your Desktop:
+Open Terminal, paste this and press Return. It saves everything to your Desktop, or to Downloads if your Desktop syncs to iCloud:
 
 ```sh
 curl -fsSLo sorta-arc https://github.com/Shimku/sorta-arc/releases/latest/download/sorta-arc && chmod +x sorta-arc && ./sorta-arc
@@ -48,8 +48,10 @@ A folder called Arc Export with:
 ## Privacy
 
 - It runs offline. There's no network code in it.
+- It's signed and notarized by Apple.
 - It reads copies of Arc's files and never changes the originals.
 - Passwords are only unlocked after you approve the macOS Keychain prompt, and the CSV can only be read by your user account. You can untick passwords before saving.
+- If the folder you pick syncs to iCloud, it warns you before putting the passwords file there.
 - About 1,600 lines of Swift in [`Sources`](Sources), no dependencies.
 
 ## What it can't recover

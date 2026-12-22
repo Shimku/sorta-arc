@@ -5,7 +5,8 @@ let usage = """
 
     Usage: sorta-arc [options]
 
-      --out <folder>     Where to put the "Arc Export" folder (default: Desktop)
+      --out <folder>     Where to put the "Arc Export" folder (default: Desktop,
+                         or Downloads if your Desktop syncs to iCloud)
       --arc-dir <folder> Arc's data folder (default: ~/Library/Application Support/Arc)
       --no-passwords     Don't export saved passwords
       --no-history       Don't export browsing history
@@ -24,7 +25,7 @@ func fail(_ message: String) -> Never {
 var arguments = Array(CommandLine.arguments.dropFirst())
 var options = ExportOptions()
 var root = ArcLibrary.defaultRoot
-var parent = FileManager.default.homeDirectoryForCurrentUser.appendingPathComponent("Desktop", isDirectory: true)
+var parent: URL?
 var reveal = true
 
 while !arguments.isEmpty {
@@ -54,13 +55,27 @@ do { scan = try Exporter.scan(root) } catch { fail(error.localizedDescription) }
 print("Found:")
 for line in scan.summaryLines { print("  \(line)") }
 
-if options.passwords && scan.totalPasswords > 0 {
+let withPasswords = options.passwords && scan.totalPasswords > 0
+let destination: URL
+if let chosen = parent {
+    destination = chosen
+    if withPasswords && Exporter.syncsToICloud(chosen) {
+        print("\nNote: \(tilde(chosen)) syncs to iCloud, so iCloud will get a copy of the passwords file. Use --no-passwords or another --out folder to avoid that.")
+    }
+} else {
+    destination = Exporter.defaultFolder(keepingPasswordsOffICloud: withPasswords)
+    if !destination.path.hasSuffix("/Desktop") {
+        print("\nYour Desktop syncs to iCloud, so this goes in \(tilde(destination)) to keep the passwords file off iCloud.")
+    }
+}
+
+if withPasswords {
     print("\nmacOS will now ask for your Mac password so Arc's saved passwords can be unlocked.")
     print("Type it and click Allow (not Always Allow).")
 }
 
 do {
-    let result = try Exporter.export(scan, into: parent, options: options)
+    let result = try Exporter.export(scan, into: destination, options: options)
     print("\nSaved to \(tilde(result.folder)):")
     for file in result.files { print("  \(file.name)") }
     for warning in result.warnings { print("\nNote: \(warning)") }

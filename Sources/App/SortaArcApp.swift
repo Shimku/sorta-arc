@@ -128,8 +128,26 @@ final class Model: ObservableObject {
         panel.canCreateDirectories = true
         panel.prompt = "Save Here"
         panel.message = "Choose where to put the \"Arc Export\" folder."
-        panel.directoryURL = FileManager.default.homeDirectoryForCurrentUser.appendingPathComponent("Desktop")
+        let withPasswords = includePasswords && scan.totalPasswords > 0
+        panel.directoryURL = Exporter.defaultFolder(keepingPasswordsOffICloud: withPasswords)
         guard panel.runModal() == .OK, let parent = panel.url else { return }
+        if withPasswords && Exporter.syncsToICloud(parent) {
+            let alert = NSAlert()
+            alert.messageText = "This folder syncs to iCloud"
+            alert.informativeText = "The passwords file isn't encrypted, so iCloud would upload a copy of it. Pick a folder that doesn't sync, like Downloads, or save without passwords."
+            alert.addButton(withTitle: "Choose Another Folder")
+            alert.addButton(withTitle: "Save Without Passwords")
+            alert.addButton(withTitle: "Save Anyway")
+            switch alert.runModal() {
+            case .alertFirstButtonReturn:
+                export(scan)
+                return
+            case .alertSecondButtonReturn:
+                includePasswords = false
+            default:
+                break
+            }
+        }
         save(scan, into: parent)
     }
 
