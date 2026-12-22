@@ -1,0 +1,589 @@
+{
+ "version": 1,
+ "sidebar": {
+  "containers": [
+   {
+    "global": {}
+   },
+   {
+    "items": [
+     "tab-001",
+     {
+      "id": "tab-001",
+      "data": {
+       "tab": {
+        "savedTitle": "Inbox (3) - Gmail",
+        "savedURL": "https://mail.google.com/mail/u/0/#inbox"
+       }
+      },
+      "childrenIds": [],
+      "createdAt": 780000001
+     },
+     "tab-002",
+     {
+      "id": "tab-002",
+      "data": {
+       "tab": {
+        "savedTitle": "Google Calendar - Week of 21 December",
+        "savedURL": "https://calendar.google.com/calendar/u/0/r/week"
+       }
+      },
+      "childrenIds": [],
+      "createdAt": 780000002
+     },
+     "tab-003",
+     {
+      "id": "tab-003",
+      "data": {
+       "tab": {
+        "savedTitle": "WhatsApp",
+        "savedURL": "https://web.whatsapp.com/"
+       }
+      },
+      "childrenIds": [],
+      "createdAt": 780000003
+     },
+     "tab-004",
+     {
+      "id": "tab-004",
+      "data": {
+       "tab": {
+        "savedTitle": "Spotify - Web Player",
+        "savedURL": "https://open.spotify.com/"
+       }
+      },
+      "childrenIds": [],
+      "createdAt": 780000004
+     },
+     "tab-005",
+     {
+      "id": "tab-005",
+      "data": {
+       "tab": {
+        "savedTitle": "GitHub",
+        "savedURL": "https://github.com/"
+       }
+      },
+      "childrenIds": [],
+      "createdAt": 780000005
+     },
+     "favorites",
+     {
+      "id": "favorites",
+      "data": {
+       "itemContainer": {
+        "containerType": {}
+       }
+      },
+      "childrenIds": [
+       "tab-001",
+       "tab-002",
+       "tab-003",
+       "tab-004",
+       "tab-005"
+      ],
+      "createdAt": 780000005
+     },
+     "tab-006",
+     {
+      "id": "tab-006",
+      "data": {
+       "tab": {
+        "savedTitle": "How to Do Great Work",
+        "savedURL": "https://paulgraham.com/greatwork.html"
+       }
+      },
+      "childrenIds": [],
+      "createdAt": 780000006
+     },
+     "tab-007",
+     {
+      "id": "tab-007",
+      "data": {
+       "tab": {
+        "savedTitle": "The Bitter Lesson",
+        "savedURL": "http://www.incompleteideas.net/IncIdeas/BitterLesson.html"
+       }
+      },
+      "childrenIds": [],
+      "createdAt": 780000007
+     },
+     "tab-008",
+     {
+      "id": "tab-008",
+      "data": {
+       "tab": {
+        "savedTitle": "As We May Think - The Atlantic",
+        "savedURL": "https://www.theatlantic.com/magazine/archive/1945/07/as-we-may-think/303881/"
+       }
+      },
+      "childrenIds": [],
+      "createdAt": 780000008
+     },
+     "folder-009",
+     {
+      "id": "folder-009",
+      "data": {
+       "list": {}
+      },
+      "childrenIds": [
+       "tab-006",
+       "tab-007",
+       "tab-008"
+      ],
+      "createdAt": 780000009,
+      "title": "Reading"
+     },
+     "tab-010",
+     {
+      "id": "tab-010",
+      "data": {
+       "tab": {
+        "savedTitle": "Lisbon - Wikipedia",
+        "savedURL": "https://en.wikipedia.org/wiki/Lisbon"
+       }
+      },
+      "childrenIds": [],
+      "createdAt": 780000010
+     },
+     "tab-011",
+     {
+      "id": "tab-011",
+      "data": {
+       "tab": {
+        "savedTitle": "Lisbon travel guide - Wikivoyage",
+        "savedURL": "https://en.wikivoyage.org/wiki/Lisbon"
+       }
+      },
+      "childrenIds": [],
+      "createdAt": 780000011
+     },
+     "tab-012",
+     {
+      "id": "tab-012",
+      "data": {
+       "tab": {
+        "savedTitle": "Flights to Lisbon",
+        "savedURL": "https://www.google.com/travel/flights"
+       }
+      },
+      "childrenIds": [],
+      "createdAt": 780000012,
+      "title": "Flights"
+     },
+     "folder-013",
+     {
+      "id": "folder-013",
+      "data": {
+       "list": {}
+      },
+      "childrenIds": [
+       "tab-010",
+       "tab-011",
+       "tab-012"
+      ],
+      "createdAt": 780000013,
+      "title": "Lisbon in May"
+     },
+     "tab-014",
+     {
+      "id": "tab-014",
+      "data": {
+       "tab": {
+        "savedTitle": "YouTube",
+        "savedURL": "https://www.youtube.com/"
+       }
+      },
+      "childrenIds": [],
+      "createdAt": 780000014
+     },
+     "tab-015",
+     {
+      "id": "tab-015",
+      "data": {
+       "tab": {
+        "savedTitle": "BBC Weather - London",
+        "savedURL": "https://www.bbc.co.uk/weather/2643743"
+       }
+      },
+      "childrenIds": [],
+      "createdAt": 780000015,
+      "title": "Weather"
+     },
+     "personal-pinned",
+     {
+      "id": "personal-pinned",
+      "data": {
+       "itemContainer": {
+        "containerType": {}
+       }
+      },
+      "childrenIds": [
+       "folder-009",
+       "folder-013",
+       "tab-014",
+       "tab-015"
+      ],
+      "createdAt": 780000015
+     },
+     "tab-016",
+     {
+      "id": "tab-016",
+      "data": {
+       "tab": {
+        "savedTitle": "Hacker News",
+        "savedURL": "https://news.ycombinator.com/"
+       }
+      },
+      "childrenIds": [],
+      "createdAt": 780000016
+     },
+     "tab-017",
+     {
+      "id": "tab-017",
+      "data": {
+       "tab": {
+        "savedTitle": "Shakshuka recipe - BBC Food",
+        "savedURL": "https://www.bbc.co.uk/food/recipes/shakshuka_35093"
+       }
+      },
+      "childrenIds": [],
+      "createdAt": 780000017
+     },
+     "tab-018",
+     {
+      "id": "tab-018",
+      "data": {
+       "tab": {
+        "savedTitle": "r/MacOS",
+        "savedURL": "https://www.reddit.com/r/MacOS/"
+       }
+      },
+      "childrenIds": [],
+      "createdAt": 780000018
+     },
+     "personal-today",
+     {
+      "id": "personal-today",
+      "data": {
+       "itemContainer": {
+        "containerType": {}
+       }
+      },
+      "childrenIds": [
+       "tab-016",
+       "tab-017",
+       "tab-018"
+      ],
+      "createdAt": 780000018
+     },
+     "tab-019",
+     {
+      "id": "tab-019",
+      "data": {
+       "tab": {
+        "savedTitle": "Linear - My issues",
+        "savedURL": "https://linear.app/"
+       }
+      },
+      "childrenIds": [],
+      "createdAt": 780000019
+     },
+     "tab-020",
+     {
+      "id": "tab-020",
+      "data": {
+       "tab": {
+        "savedTitle": "Figma",
+        "savedURL": "https://www.figma.com/files/recent"
+       }
+      },
+      "childrenIds": [],
+      "createdAt": 780000020
+     },
+     "tab-021",
+     {
+      "id": "tab-021",
+      "data": {
+       "tab": {
+        "savedTitle": "Q1 planning - Google Docs",
+        "savedURL": "https://docs.google.com/document/d/example"
+       }
+      },
+      "childrenIds": [],
+      "createdAt": 780000021
+     },
+     "tab-022",
+     {
+      "id": "tab-022",
+      "data": {
+       "tab": {
+        "savedTitle": "Roadmap - Google Sheets",
+        "savedURL": "https://docs.google.com/spreadsheets/d/example"
+       }
+      },
+      "childrenIds": [],
+      "createdAt": 780000022
+     },
+     "tab-023",
+     {
+      "id": "tab-023",
+      "data": {
+       "tab": {
+        "savedTitle": "Design review notes",
+        "savedURL": "https://www.notion.so/example-review"
+       }
+      },
+      "childrenIds": [],
+      "createdAt": 780000023
+     },
+     "tab-024",
+     {
+      "id": "tab-024",
+      "data": {
+       "tab": {
+        "savedTitle": "Mockups v3",
+        "savedURL": "https://www.figma.com/design/example"
+       }
+      },
+      "childrenIds": [],
+      "createdAt": 780000024
+     },
+     "split-025",
+     {
+      "id": "split-025",
+      "data": {
+       "splitView": {
+        "layoutOrientation": "vertical"
+       }
+      },
+      "childrenIds": [
+       "tab-023",
+       "tab-024"
+      ],
+      "createdAt": 780000025
+     },
+     "folder-026",
+     {
+      "id": "folder-026",
+      "data": {
+       "list": {}
+      },
+      "childrenIds": [
+       "tab-021",
+       "tab-022",
+       "split-025"
+      ],
+      "createdAt": 780000026,
+      "title": "Docs"
+     },
+     "tab-027",
+     {
+      "id": "tab-027",
+      "data": {
+       "tab": {
+        "savedTitle": "Stripe Dashboard",
+        "savedURL": "https://dashboard.stripe.com/"
+       }
+      },
+      "childrenIds": [],
+      "createdAt": 780000027
+     },
+     "work-pinned",
+     {
+      "id": "work-pinned",
+      "data": {
+       "itemContainer": {
+        "containerType": {}
+       }
+      },
+      "childrenIds": [
+       "tab-019",
+       "tab-020",
+       "folder-026",
+       "tab-027"
+      ],
+      "createdAt": 780000027
+     },
+     "tab-028",
+     {
+      "id": "tab-028",
+      "data": {
+       "tab": {
+        "savedTitle": "Fix flaky sign-in test by sam - Pull Request #482",
+        "savedURL": "https://github.com/example/app/pull/482"
+       }
+      },
+      "childrenIds": [],
+      "createdAt": 780000028
+     },
+     "tab-029",
+     {
+      "id": "tab-029",
+      "data": {
+       "tab": {
+        "savedTitle": "Swift concurrency - Documentation",
+        "savedURL": "https://developer.apple.com/documentation/swift/concurrency"
+       }
+      },
+      "childrenIds": [],
+      "createdAt": 780000029
+     },
+     "work-today",
+     {
+      "id": "work-today",
+      "data": {
+       "itemContainer": {
+        "containerType": {}
+       }
+      },
+      "childrenIds": [
+       "tab-028",
+       "tab-029"
+      ],
+      "createdAt": 780000029
+     },
+     "note-030",
+     {
+      "id": "note-030",
+      "data": {
+       "arcDocument": {
+        "arcDocumentID": "demo-note"
+       }
+      },
+      "childrenIds": [],
+      "createdAt": 780000030,
+      "title": "Launch checklist"
+     },
+     "easel-031",
+     {
+      "id": "easel-031",
+      "data": {
+       "easel": {
+        "easelID": "demo-easel"
+       }
+      },
+      "childrenIds": [],
+      "createdAt": 780000031,
+      "title": "Mood board"
+     },
+     "tab-032",
+     {
+      "id": "tab-032",
+      "data": {
+       "tab": {
+        "savedTitle": "Vercel - Overview",
+        "savedURL": "https://vercel.com/dashboard"
+       }
+      },
+      "childrenIds": [],
+      "createdAt": 780000032
+     },
+     "tab-033",
+     {
+      "id": "tab-033",
+      "data": {
+       "tab": {
+        "savedTitle": "example/side-project",
+        "savedURL": "https://github.com/example/side-project"
+       }
+      },
+      "childrenIds": [],
+      "createdAt": 780000033
+     },
+     "side-pinned",
+     {
+      "id": "side-pinned",
+      "data": {
+       "itemContainer": {
+        "containerType": {}
+       }
+      },
+      "childrenIds": [
+       "tab-032",
+       "tab-033",
+       "note-030",
+       "easel-031"
+      ],
+      "createdAt": 780000033
+     },
+     "tab-034",
+     {
+      "id": "tab-034",
+      "data": {
+       "tab": {
+        "savedTitle": "Product Hunt",
+        "savedURL": "https://www.producthunt.com/"
+       }
+      },
+      "childrenIds": [],
+      "createdAt": 780000034
+     },
+     "side-today",
+     {
+      "id": "side-today",
+      "data": {
+       "itemContainer": {
+        "containerType": {}
+       }
+      },
+      "childrenIds": [
+       "tab-034"
+      ],
+      "createdAt": 780000034
+     }
+    ],
+    "spaces": [
+     "space-personal",
+     {
+      "id": "space-personal",
+      "title": "Personal",
+      "profile": {
+       "default": true
+      },
+      "containerIDs": [
+       "unpinned",
+       "personal-today",
+       "pinned",
+       "personal-pinned"
+      ]
+     },
+     "space-work",
+     {
+      "id": "space-work",
+      "title": "Work",
+      "profile": {
+       "default": true
+      },
+      "containerIDs": [
+       "unpinned",
+       "work-today",
+       "pinned",
+       "work-pinned"
+      ]
+     },
+     "space-side",
+     {
+      "id": "space-side",
+      "title": "Side project",
+      "profile": {
+       "default": true
+      },
+      "containerIDs": [
+       "unpinned",
+       "side-today",
+       "pinned",
+       "side-pinned"
+      ]
+     }
+    ],
+    "topAppsContainerIDs": [
+     {
+      "default": true
+     },
+     "favorites"
+    ]
+   }
+  ]
+ }
+}

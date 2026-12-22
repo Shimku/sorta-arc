@@ -1,0 +1,6 @@
+build/
+.DS_Store
+# Never commit a real export or real Arc data.
+Arc Export*/
+*.csv
+StorableSidebar.*.json
