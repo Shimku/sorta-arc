@@ -213,7 +213,7 @@ check(readMe.contains("Passwords - Personal.csv") && readMe.contains("Import Pas
 
 let allText = (try? fm.subpathsOfDirectory(atPath: folder.path))?.filter { $0.hasSuffix(".html") || $0.hasSuffix(".txt") || $0.hasSuffix(".csv") }
     .map { read(folder, $0) }.joined() ?? ""
-check(!allText.contains("\u{2014}") && !allText.contains("\u{2013}"), "no em or en dashes in output")
+check(!["\u{2014}", "\u{2013}", "\u{2018}", "\u{2019}", "\u{201C}", "\u{201D}", "\u{2026}", "\u{00B7}"].contains { allText.contains($0) }, "plain punctuation only in output")
 
 // Wrong key: nothing decrypts, everything else still saved.
 let wrong = try! Exporter.export(scan, into: out, options: ExportOptions(), now: now, secret: { "not the key" })

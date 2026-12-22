@@ -6,7 +6,7 @@ Arc stopped working on 22 December 2026. Open it now and you just get a goodbye 
 
 Free, works offline, nothing leaves your Mac. macOS 12 or later, Apple silicon or Intel.
 
-Made by the person building [Sorta](https://sorta.so), a new browser.
+Brought to you by [Sorta](https://sorta.so), a UX-first browser. Coming soon.
 
 <img src="docs/app.png" width="500" alt="Sorta Arc window listing the spaces, tabs, archived tabs, passwords and history it found">
 
@@ -61,7 +61,7 @@ A folder called **Arc Export** with:
 
 ## Why "Sorta"
 
-I used Arc every day, and when it went I started building my own browser, [Sorta](https://sorta.so). This tool is the first thing I needed after the shutdown, so here it is for everyone else.
+I'm building a browser called [Sorta](https://sorta.so). It's UX-first, and it's coming soon. If Arc was your browser, it's a good one to try next. Check it out at [sorta.so](https://sorta.so).
 
 ## Build it yourself
 

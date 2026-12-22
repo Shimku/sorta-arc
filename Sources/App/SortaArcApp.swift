@@ -167,7 +167,7 @@ struct ContentView: View {
 
             switch model.phase {
             case .scanning:
-                ProgressView("Looking for Arc's data…")
+                ProgressView("Looking for Arc's data...")
                     .frame(maxWidth: .infinity, alignment: .leading)
             case .ready(let scan):
                 ready(scan)
@@ -184,7 +184,7 @@ struct ContentView: View {
                 VStack(alignment: .leading, spacing: 14) {
                     Text(message).fixedSize(horizontal: false, vertical: true)
                     HStack {
-                        Button("Choose Arc Folder…") { model.chooseArcFolder() }
+                        Button("Choose Arc Folder...") { model.chooseArcFolder() }
                         Spacer()
                         Button("Try Again") { model.scan() }
                     }
@@ -218,10 +218,10 @@ struct ContentView: View {
                     .disabled(scan.totalHistory == 0)
             }
             HStack {
-                Button("Use a Different Arc Folder…") { model.chooseArcFolder() }
+                Button("Use a Different Arc Folder...") { model.chooseArcFolder() }
                     .buttonStyle(.link)
                 Spacer()
-                Button("Save Everything…") { model.export(scan) }
+                Button("Save Everything...") { model.export(scan) }
                     .keyboardShortcut(.defaultAction)
                     .controlSize(.large)
             }
